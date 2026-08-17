@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**soultwilr/soultwilr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### > INITIALIZING ANONYMOUS SESSION... 📡
 
-Here are some ideas to get you started:
+![Hackerman Meme](https://i.giphy.com/YQitE4YNQNahy.webp)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### *"I'm in."* (I just used Inspect Element) 🕵️‍♂️
+
+---
+``` bash
+
+> CURRENT_STATUS: Typing furiously on a mechanical keyboard to look busy.
+> SPECIAL_SKILL: Calling a syntax error a "security feature."
+> PHILOSOPHY: If it compiles, "don't ask questions."
+
+```
+
+
+<br>
+
+[> ESTABLISH_SECURE_CHANNEL (Email)](mailto:soultwilr@gmail.com)
+
+</div>
